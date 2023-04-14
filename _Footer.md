@@ -1,1 +1,1 @@
-![](https://giphy.com/gifs/kawaii-clapping-Diym3aZO1dHzO)
+![](https://assets.mubicdn.net/images/notebook/post_images/28466/images-w1400.png?1562796721)
