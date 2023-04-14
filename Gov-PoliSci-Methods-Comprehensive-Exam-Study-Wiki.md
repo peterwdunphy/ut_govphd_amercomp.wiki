@@ -5,11 +5,11 @@ This Wiki is my study guide for comprehensive exams (comps) in Methodology for t
 While there is no coding or data analysis in our comps, I include $\texttt{R}$ code as relevant to help explain key concepts to myself.
 
 The main topics of this study guide include:
-1. Probability and set theory
-2. Linear Regression (OLS, WLS, +)
-3. Non-linear Regressions (Logit, Poisson, Event Count, Survival, Longitudinal)
+1. Econometrics (G1 Stats sequence 1, 2, & 3)
+3. Panel and Longitudinal Data Analysis
 4. Causal Inference
-5. Machine Learning & Big Data
+5. Bayesian Analysis
+6. Machine Learning & Big Data
 
-Each topic is devolved into a variety of sections and subsections accordingly. The end of each section will contain past or example comp questions that have asked similar.
+Each topic is devolved into a variety of sections and subsections accordingly. Main topic 1 (Econometrics) is by far the longest section. The end of each section will contain past or example comp questions that have asked similar.
 
