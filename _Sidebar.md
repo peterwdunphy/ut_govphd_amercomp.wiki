@@ -1,6 +1,6 @@
 ### [Home](https://github.com/peterwdunphy/govphd_methodscomp/wiki)
 
-### [Econometrics](https://github.com/peterwdunphy/govphd_methodscomp/wiki/(1.)-Econometrics)
+### [Institutions](https://github.com/peterwdunphy/govphd_methodscomp/wiki/(1.)-Political-Institutions)
 ####  Preliminaries (Probability & Set Theory)
 #### Estimators 
 #### Simple Linear Regression
