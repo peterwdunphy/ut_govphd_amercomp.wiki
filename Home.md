@@ -10,3 +10,5 @@ The main topics of this study guide include:
     Race & Ethnic Politics 
 
 Each topic is devolved into a variety of sections and subsections accordingly. 
+
+All rights reserved to original authors, and to the University of Texas at Austin for previous material.
