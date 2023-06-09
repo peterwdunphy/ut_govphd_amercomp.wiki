@@ -80,8 +80,21 @@ Below are the texts discussed divided by primary and secondary topic. Note, we d
 * Payson, J. A. (2020). "Cities in the statehouse: How local governments use lobbyists to secure state funding." _JOP_.
 * Parinandi, S. C. (2020). "Policy inventing and borrowing among state legislatures." _AJPS_.
 
-
 ## Political Behavior
+
+### Foundations & Measurement
+* Achen and Bartels (2016). _Democracy for realists: Why elections do not produce responsive government.
+* Berinsky, A.J. (2017) "Measuring public opinion with surveys." _Annual Review of Political Science_.
+
+### Attitude formation, stability, and sophistication
+* Luskin, R.C. (1987) "Measuring political sophistication." _AJPS_.
+* Zaller (1992). _The Nature and Origins of Mass Opinion_. 
+* Zaller (2012). "What nature and origins leaves out." _Critical Review_. 
+* Converse (1964). "The nature of belief systems in mass publics."  _Critical Review_.
+* Delli Carpini, Michael X. and Scott Keeter (1996). _What Americans Know About Politics and Why It Matters._
+* Campbell, A., Converse, P. E., Miller, W. E., & Stokes, D. E. (1980). _The American Voter._
+* Tesler, M. (2015). "Priming predispositions and changing policy positions: An account of when mass opinion is primed or changed." _AJPS_.
+* Oskooii, K.A., Lajevardi, N. and Collingwood, L. (2021). "Opinion shift and stability: The information environment and long-lasting opposition to Trump’s Muslim ban." _Political Behavior_.
 
 
 ## Political Parties
