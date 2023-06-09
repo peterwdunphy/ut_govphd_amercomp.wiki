@@ -8,11 +8,80 @@ Below are the texts discussed divided by primary and secondary topic. Note, we d
 *    Dahl (1961). _Who Governs?_
 *    Schattschneider (1975). _The Semi-Sovereign People_
 
+### Parties as Institutions
+* Aldrich (2011). _Why Parties? A Second Look._
+* Snyder and Ting (2002). "An informational rationale for political parties." _AJPS_.
+* Noel (2012). "The coalitional merchants: The ideological roots of the civil rights realignment." _JOP_.
+* Blum (2020). _How the Tea Party Captured the GOP: Insurgent Factions in American Politics_
+* Gamm and Kousser (2021). "Life, literacy, and the pursuit of prosperity: Party competition and policy outcomes in 50 states." _JOP_.
+* Hetherington (2001). "Resurgent mass partisanship: The role of elite polarization." _APSR_.
+* Hall and Thompson (2018). "Who punishes extremist nominees? Candidate ideology and turning out the base in U.S. elections." _APSR_.
+* Lax, Phillips, and Zelizer (2019). "The party or the purse? Unequal representation in the US Senate." _APSR_.
+
+### Interest Groups
+* Baumgartner et al., _Lobbying and Policy Change: Who Wins, Who Loses, and Why._ 
+* Ansolabehere, de Figueiredo, and Snyder (2003). "Why is there so little money in U.S. politics?" _Journal of Economic Perspectives._
+* Hall and Deardoff (2006). Lobbying as legislative subsidy. _APSR_.
+* Fouirnaies and Hall (2018). "How do interest groups seek access to committees?" _AJPS_.
+* Crosson, Furnas, and Lorenz (2020). "Polarized pluralism: Organizational preferences and biases in the American pressure system." _APSR_.
+* Dwidar (2022). "Coalitional lobbying and intersectional representation in American rulemaking." _APSR_.
+
+
+### Congress
+* Mayhew (1974). _Congress: The Electoral Connection_
+* Fenno (1977). "U.S. House members in their constituencies: An exploration." _APSR_.
+* Canes-Wrone, Brady, and Cogan (2002). "Out of step, out of office: Electoral accountability and House members' voting." _APSR_.
+* Kaslovsky (2022). "Senators at home: Local attentiveness and policy representation in Congress." _APSR_.
+* Treul, Thomsen, Volden and Wiseman (2022). "The primary path for turning legislative effectiveness into electoral success." _JOP_.
+* Binder (1996). "The partisan basis of procedural choice: Allocating parliamentary rights in the House, 1789-1990." _APSR_.
+* Lebo, McGlynn, and Koger (2007). "Strategic party government: Party influence in Congress, 1789-2000." _AJPS_.
+* Hit, Volden, and Wiseman (2017). "Spatial models of legislative effectiveness." _AJPS_.
+* Fong (2020). "Expertise, networks, and interpersonal influence in Congress." _JOP_.
+* Ballart (2022). "Bill text and agenda control in the U.S. Congress." _JOP_.
+
+### Presidency
+* Howell (2003). _Power without Persuasion: The Politics of Direct Presidential Action_.
+* Kriner and Reeves (2015). "Presidential particularism and divide-the-dollar politics." _APSR_.
+* Kinane (2021). "Control without confirmation: The politics of vacancies in presidential appointments." _APSR_.
+* Lowande and Rogowski (2021). "Executive power in crisis." _APSR_.
+
+### Executive-Legislative Relations
+* McCarty and Razaghian (1999). "Advice and consent: Senate responses to executive branch nominations 1885-1996." _AJPS_.
+* Groseclose and McCarty (2001). "The politics of blame: Bargaining before an audience." _AJPS_.
+* Hassell, H. J. G. and Kernell, S. (2016). "Veto rhetoric and legislative riders." _AJPS_.
+* Ritchie, M. N. (2018). "Back-channel representation: A study of the strategic communication of Senators with the U.S. Department of Labor." _JOP_.
+* Bolton, A. and Thrower, S. (2019). "The constraining power of the purse: Executive discretion and legislative appropriations." _JOP_.
+* Bolton, A. (2022). Gridlock, bureaucratic control, and nonstatutory policymaking in Congress. _AJPS_.
+
+### Judicial Politics:
+* Hansford, T. G. and Spriggs, II, J. F. (2006). _The Politics of Precedent on the U.S. Supreme Court_
+* Bailey, M. A. and Maltzman, F. (2008). "Does legal doctrine matter? Unpacking law and policy preferences on the US Supreme Court." _APSR_.
+* Welch, Combs, and Gruhl (1998). "Do black judges make a difference?" _AJPS_.
+* Epstein, L., Parker, C. M., and Segal, J. A. (2018). "Do justices defend the speech they hate? An analysis of in-group bias on the U.S. Supreme Court." _Journal of Law and Courts_.
+* Ainsley, C., Carrubba, C., and Vanberg, G. (2021). "The future matters: Judicial preferences over legal rules and decision-making on collegial courts." _Journal of Law and Courts_.
+* Caldeira, G. A. and Wright, J. R. (1988). "Organized interests and agenda setting in the U.S. Supreme Court." _APSR_.
+* Whittington, K. E. (2005)."Interpose your friendly hand: Political supports for the exercise of judicial review by the United States Supreme Court." _APSR_.
+* Black, R. C. and Owens, R. J. (2016). "Courting the president: How circuit court judges alter their behavior for promotion to the Supreme Court." _AJPS_.
+* Beim (2017). "Learning in the judicial hierarchy." _JOP_. 
+* Lane, E. A. (2022). "A separation-of-powers approach to the Supreme Court's shrinking caseload." _Journal of Law and Courts_.
+* Nelson, M. J. and Gibson, J. L. (2019). "How does hyper-politicized rhetoric affect the U.S. Supreme Court's legitimacy?" _JOP_.
+
+### Bureaucracy
+* Epstein, D. and O'Halloran, S. (1994). "Administrative procedures, information, and agency discretion." _AJPS_.
+* Carpenter, D., Chattopadhyay, J., Mo t, S., and Nall, C. (2012). "The complications of controlling agency time discretion: FDA review deadlines and postmarket drug safety." _AJPS_.
+* Krause, G. A. and O'Connell, A. J. (2016). "Experiential learning and presidential management of the us federal bureaucracy: Logic and evidence from agency leadership appointments." _AJPS_.
+* Lowande, K. (2018). Who polices the administrative state? _APSR_.
+* Knox, D., Lowe, W., and Mummolo, J. (2020). "Administrative records mask racially biased policing." _APSR_.
+
+#### State and Local Politics
+* Berry, C. (2008). "Piling on: Multilevel government and the fiscal common-pool." _AJPS_.
+* Shipan, C. R. and Volden, C. (2006). "Bottom-up federalism: The diffusion of antismoking policies from US cities to states." _AJPS_.
+* Rugh, J. S. and Trounstine, J. (2011). "The provision of local public goods in diverse communities: Analyzing municipal bond elections." _JOP_.
+* Payson, J. A. (2020). "Cities in the statehouse: How local governments use lobbyists to secure state funding." _JOP_.
+* Parinandi, S. C. (2020). "Policy inventing and borrowing among state legislatures." _AJPS_.
 
 
 ## Political Behavior
-
-
 
 
 ## Political Parties
