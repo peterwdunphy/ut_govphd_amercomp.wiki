@@ -291,31 +291,93 @@ categorization.”
 Review of Political Science._
 
 ### Construction of Group Identification
-* McDaniel, Eric L. 2019. “The Prophetic and the Prosperous: Religious Ideologies
+* McDaniel, Eric (2019) “The Prophetic and the Prosperous: Religious Ideologies
 and the Maintenance of Group Consciousness.” _PRQ_
 
 ## Political Behavior
 
 ### Majority Attitudes (Minorities as Objects)
-* Tesler, Michael. 2013. “The Return of Old-Fashioned Racism to White Americans’
-Partisan Preferences in the Early Obama Era. Journal of Politics 75 (01): 110-123.
-* Tesler, Michael. 2012. The Spillover of Racialization into Health Care: How
-President Obama Polarized Public Opinion by Racial Attitudes and Race.
-American Journal of Political Science 56 (3): 690-704.
-* Hopkins, Daniel. 2010. “Politicized Places: Explaining Where and When
-Immigrants Provoke Local Opposition.” American Political Science Review
-104(1):40-60.
-* Hopkins, Daniel J. 2014. “One language, two meanings: partisanship and responses
-to Spanish.” Political Communication 31(3):421-45.
-* Stephens-Dougan, LaFleur. 2016. Priming Racial Resentment without Stereotypic
-Cues. Journal of Politics 78 (3): 687-704.
+* Tesler, Michael (2013) “The Return of Old-Fashioned Racism to White Americans’
+Partisan Preferences in the Early Obama Era." _JOP_.
+* Tesler, Michael (2012) "The Spillover of Racialization into Health Care: How
+President Obama Polarized Public Opinion by Racial Attitudes and Race." _AJPS_.
+* Hopkins, Daniel (2010) “Politicized Places: Explaining Where and When
+Immigrants Provoke Local Opposition.” _APSR_.
+* Hopkins, Daniel J (2014) “One language, two meanings: partisanship and responses
+to Spanish.” _Political Communication_.
+* Stephens-Dougan, LaFleur (2016) Priming Racial Resentment without Stereotypic
+Cues. _JOP_.
 
 ### Minority Attitudes (Minority as Subjects)
+* McKenzie, Brian D., and Stella M. Rouse (2013) “Shades of Faith: Religious
+Foundations of Political Attitudes among African Americans, Latinos, and
+Whites.” _AJPS_.
+* Dawson, Michael C (2001) _Black Visions: The Roots of Contemporary African-
+American Political Ideologies._
+* Harris-Lacewell, Melissa V (2003 )“The Heart of the Politics of Race: Centering
+Black People in the Study of White Racial Attitudes.” _Journal of Black Studies_.
 
+### Participation, Mobilization, and Social Movements
+* Harris, Fredrick C., Valeria Sinclair-Chapman, and Brian D. McKenzie (2005)
+“Macrodynamics of Black Political Participation in the Post-Civil Rights Era.”
+_JOP_
+* Valenzuela, Ali A., and Melissa R. Michelson (2016) “Turnout, Status, and
+Identity: Mobilizing Latinos to Vote with Group Appeals.” _APSR_.
+* McDaniel, Eric L (2008) _Politics in the Pews: The Political Mobilization of Black
+Churches._ 
+
+### Parties
+* Philpot, Tasha S (2007) _Race, Republicans, and the Return of the Party of Lincoln._
+* White, Ismail K., and Chryl Nicole Laird (2020) _Steadfast Democrats: How Social
+Forces Shape Black Political Behavior. 
 
 ## Political Institutions
+* Guinier, Lani (1994) _The Tyranny of the Majority: Fundamental Fairness in
+Representative Democracy._
+
+### Elections 
+* Cho, Wendy Tam (1995) “Asian - A Monolithic Voting Bloc?” _Political Behavior_.
+* Stephens-Dougan, LaFleur (2020) _Race to the Bottom : How Racial Appeals Work
+in American Politics, Chicago Studies in American Politics._
+* Kam, Cindy D., and Donald R. Kinder (2012) "Ethnocentrism as a Short-Term
+Force in the 2008 American Presidential Election."_AJPS_.
+
+### Descriptive Representation
+* Preuhs, R. R. (2005). "Descriptive Representation, Legislative Leadership, and Direct
+Democracy: Latino Influence on English Only Laws in the States, 1984-2002." _State
+Politics & Policy Quarterly_.
+* Foxworth, Raymond, Amy H. Liu, and Anand Edward Sokhey (2015) “Incorporating
+Native American History into the Curriculum: Descriptive Representation or
+Campaign Contributions?” _Social Science Quarterly_.
+* Minta, Michael D (2011) _Oversight: Representing the Interests of Blacks and Latinos
+in Congress._
+
+### Substantive Representation
+* Smith, Robert C (1996) _We Have No Leaders: African Americans in the Post-Civil
+Rights Era._
+* Hero, Rodney E., and Caroline J. Tolbert (1995) “Latinos and Substantive
+Representation in the U.S. House of Representatives: Direct, Indirect, or
+Nonexistent.” _AJPS_.
 
 ## Group Interactions and Intersectionality
+
+### Inter-Group Cooperation and Conflict
+* Benjamin, Andrea (2017) “Coethnic endorsements, out-group candidate preferences,
+and perceptions in local elections.” _Urban Affairs Review_.
+* Sanchez, Gabriel R (2008) “Latino Group Consciousness and Perceptions of Commonality with African Americans.” _Social Science Quarterly_.
+
+### Effects of Diversity
+* Howard, Christopher (2007) _The Welfare State Nobody Knows: Debunking Myths
+About U.S. Social Policy_.
+
+### Multidimensionality and Intersectionality
+* Metzl, Jonathan (2019) _Dying of Whiteness: How the Politics of Racial Resentment
+Is Killing America's Heartland._
+* Cohen, Cathy J (1999) _The Boundaries of Blackness: AIDS and the Breakdown of
+Black Politics._
+
+
+
 
 
 
