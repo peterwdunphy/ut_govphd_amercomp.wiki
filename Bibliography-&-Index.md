@@ -1,37 +1,39 @@
 Books:
-* Dahl (1961). _Who Governs?_
-*    Schattschneider (1975). _The Semi-Sovereign People_
+
+* Achen and Bartels (2016). _Democracy for realists: Why elections do not produce responsive government._
 * Aldrich (2011). _Why Parties? A Second Look._
-* Blum (2020). _How the Tea Party Captured the GOP: Insurgent Factions in American Politics_
-* Baumgartner et al., Lobbying and Policy Change: Who Wins, Who Loses, and Why. 
-* Mayhew (1974). _Congress: The Electoral Connection_
-* Howell (2003). _Power without Persuasion: The Politics of Direct Presidential Action_.
-* Hansford, T. G. and Spriggs, II, J. F. (2006). _The Politics of Precedent on the U.S. Supreme Court_
-* Achen and Bartels (2016). _Democracy for realists: Why elections do not produce responsive government.
-* Delli Carpini, Michael X. and Scott Keeter (1996). _What Americans Know About Politics and Why It Matters._
-* Campbell, A., Converse, P. E., Miller, W. E., & Stokes, D. E. (1980). _The American Voter._
-* White, Ismail. and Laird, Chryl. (2020) _Steadfast Democrats_
-* Downs (1957). _An Economic Theory of Democracy._
-* Ware, Alan (1997) _Parties and Party Systems_
-* Cox, Gary. 1997. _Making Votes Count._
-* Petrocik, John R (1981) _Party Coalitions._
+* Baumgartner et al., Lobbying and Policy Change: Who Wins, Who Loses, and Why.
 * Bibby, John F. and Brian F. Schaffner (2007) _Politics, Parties, and Elections in America._
-* Rosenstone, Steven J., Roy L. Behr, and Edward H. Lazarus (1984) _Third Parties in America_
-* Dawson, Michael C (2001) _Black Visions: The Roots of Contemporary African- American Political Ideologies._
-* McDaniel, Eric L (2008) _Politics in the Pews: The Political Mobilization of Black Churches._ 
-* Philpot, Tasha S (2007) _Race, Republicans, and the Return of the Party of Lincoln._
-* Guinier, Lani (1994) _The Tyranny of the Majority: Fundamental Fairness in Representative Democracy._
-* Stephens-Dougan, LaFleur (2020) _Race to the Bottom: How Racial Appeals Work in American Politics, Chicago Studies in American Politics._
-* Minta, Michael D (2011) _Oversight: Representing the Interests of Blacks and Latinos in Congress._
-* Smith, Robert C (1996) _We Have No Leaders: African Americans in the Post-Civil Rights Era._
-* Metzl, Jonathan (2019) _Dying of Whiteness: How the Politics of Racial Resentment Is Killing America's Heartland._
+* Blum (2020). _How the Tea Party Captured the GOP: Insurgent Factions in American Politics_
+* Campbell, A., Converse, P. E., Miller, W. E., & Stokes, D. E. (1980). _The American Voter._
 * Cohen, Cathy J (1999) _The Boundaries of Blackness: AIDS and the Breakdown of Black Politics._
+* Cox, Gary. 1997. _Making Votes Count._
+* Dahl (1961). _Who Governs?_
+* Dawson, Michael C (2001) _Black Visions: The Roots of Contemporary African- American Political Ideologies._
+* Delli Carpini, Michael X. and Scott Keeter (1996). _What Americans Know About Politics and Why It Matters._
+* Downs (1957). _An Economic Theory of Democracy._
+* Guinier, Lani (1994) _The Tyranny of the Majority: Fundamental Fairness in Representative Democracy._
+* Hansford, T. G. and Spriggs, II, J. F. (2006). _The Politics of Precedent on the U.S. Supreme Court_
 * Howard, Christopher (2007) _The Welfare State Nobody Knows: Debunking Myths About U.S. Social Policy_.
+* Howell (2003). _Power without Persuasion: The Politics of Direct Presidential Action_.
+* Mayhew (1974). _Congress: The Electoral Connection_
+* McDaniel, Eric L (2008) _Politics in the Pews: The Political Mobilization of Black Churches._
+* Metzl, Jonathan (2019) _Dying of Whiteness: How the Politics of Racial Resentment Is Killing America's Heartland._
+* Minta, Michael D (2011) _Oversight: Representing the Interests of Blacks and Latinos in Congress._
+* Petrocik, John R (1981) _Party Coalitions._
+* Philpot, Tasha S (2007) _Race, Republicans, and the Return of the Party of Lincoln._
+* Rosenstone, Steven J., Roy L. Behr, and Edward H. Lazarus (1984) _Third Parties in America_
+* Schattschneider (1975). _The Semi-Sovereign People_
+* Smith, Robert C (1996) _We Have No Leaders: African Americans in the Post-Civil Rights Era._
+* Stephens-Dougan, LaFleur (2020) _Race to the Bottom: How Racial Appeals Work in American Politics, Chicago Studies in American Politics._
+* Ware, Alan (1997) _Parties and Party Systems_
+* White, Ismail. and Laird, Chryl. (2020) _Steadfast Democrats_
+
 
 
 Journal Articles:
-*    Bachrach and Baratz (1962). "Two faces of power." _APSR_.
-*    Moe (2005). "Power and political institutions." _Perspectives on Politics_.
+* Bachrach and Baratz (1962). "Two faces of power." _APSR_.
+* Moe (2005). "Power and political institutions." _Perspectives on Politics_.
 * Snyder and Ting (2002). "An informational rationale for political parties." _AJPS_.
 * Noel (2012). "The coalitional merchants: The ideological roots of the civil rights realignment." _JOP_.
 * Blum (2020). _How the Tea Party Captured the GOP: Insurgent Factions in American Politics_
