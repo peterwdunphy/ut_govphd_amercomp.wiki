@@ -253,11 +253,23 @@ Perspectives_.
 
 #### Third Parties, Rise and Dominant Party Control
 * Hrano, Shigeo and James Snyder Jr (2007) “The Decline of Third-Party Voting in the United States." _JOP_.
-* Lee, Daniel. 2014. “Third-Party Threat and the Dimensionality of Major-Party Roll Call Voting.” _Public Choice_
-* McCann, James A., Ronald B. Rapoport and Walter J. Stone. 1999. “Heeding the Call: An Assessment of Mobilization into H. Ross Perot's 1992 Presidential Campaign.” _AJPS_.
-* Stone, Walter and Ronald Rapoport. 2001. “It’s Perot, Stupid! The Legacy of the 1992 Perot Movement in the Major Party System, 1994-2000.” _PS_.
-* Rosenstone, Steven J., Roy L. Behr, and Edward H. Lazarus. 1984. _Third Parties in America_
-* Lee, Daniel. 2012. “Major Party Positioning and Third Party Threat.” _PRQ_.
+* Lee, Daniel (2014) “Third-Party Threat and the Dimensionality of Major-Party Roll Call Voting.” _Public Choice_
+* McCann, James A., Ronald B. Rapoport and Walter J. Stone (1999) “Heeding the Call: An Assessment of Mobilization into H. Ross Perot's 1992 Presidential Campaign.” _AJPS_.
+* Stone, Walter and Ronald Rapoport (2001) “It’s Perot, Stupid! The Legacy of the 1992 Perot Movement in the Major Party System, 1994-2000.” _PS_.
+* Rosenstone, Steven J., Roy L. Behr, and Edward H. Lazarus (1984) _Third Parties in America_
+* Lee, Daniel (2012) “Major Party Positioning and Third Party Threat.” _PRQ_.
+
+### Parties in Government
+* Aldrich
+* Ware
+* Bibby and Schaffner
+* Davidson, Roger H (2001) “Congressional Parties, Leaders, and Committees” In Jeffrey E. Cohen, Richard Fleisher, and Paul Kantor (eds.) _American Political Parties: Decline or Resurgence?_
+* Binder, Sarah A (2001) “Can the Parties Govern?” In Jeffrey E. Cohen, Richard Fleisher, and Paul Kantor (eds.) _American Political Parties: Decline or Resurgence?_
+
+## Emergent Issues and Future of Political Parties
+* Pomper, Gerald M (2001) “Party Responsibility and the Future of American Democracy” In Jeffrey E. Cohen, Richard Fleisher, and Paul Kantor (eds.) _American Political Parties: Decline or Resurgence?_ 
+* Lowi, Theodore (2001) “The Political Parties and the Future State of the Union” In Jeffrey E. Cohen, Richard Fleisher, and Paul Kantor (eds.) _American Political Parties: Decline or Resurgence?_ 
+* Cohen, Jeffrey E. and Paul Kantor (2001) “Decline and Resurgence in the American Party System” In Jeffrey E. Cohen, Richard Fleisher, and Paul Kantor (eds.) _American Political Parties: Decline or Resurgence?_ 
 
 
 # Race & Ethnic Politics
