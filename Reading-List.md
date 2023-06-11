@@ -128,39 +128,88 @@ Below are the texts discussed divided by primary and secondary topic. Note, we d
 framing as we know it. . . and the future of media effects." _Mass Communication and Society_.
 
 #### Mobilization
-
-
+* Rosenstone, S.J. and Hansen, J.M., (1993) _Mobilization, participation, and democracy in
+America._
+* Kalla, J.L. and Broockman, D.E. (2018) "The minimal persuasive effects of campaign contact in general elections: Evidence from 49 field experiments." _APSR_.
+* Han, H. (2016) "The organizational roots of political activism: Field experiments on
+creating a relational context." _APSR_.
+* Valenzuela, A.A. and Michelson, M.R. 2016. "Turnout, status, and identity: Mobilizing
+Latinos to vote with group appeals." _APSR_.
 
 #### Representation and Accountability
 
-
-
+* Achen and Bartels (2016). _Democracy for realists: Why elections do not produce responsive government.
+Miller, W.E. and Stokes, D.E. (1963) "Constituency influence in Congress." _APSR_. 
+• Broockman, D.E. (2016). "Approaches to studying policy representation." _LSQ_.
+• Ocampo, A.X. (2018) "The wielding influence of political networks: representation in
+majority-Latino districts." _PRQ_
+• Gause, L. (2020) "Revealing issue salience via costly protest: How legislative behavior
+following protest advantages low-resource groups." _BJPS_.
 
 ### Complications and Emergent Issues in Political Behavior
 
 #### Inequality
-
+* Achen and Bartels (2016). _Democracy for realists: Why elections do not produce responsive government.
+* Weaver, V.M. and Lerman, A.E., 2010. Political consequences of the carceral
+state. _APSR_
+* Lax, J.R., Phillips, J.H. and Zelizer, A., 2019. The party or the purse? Unequal
+representation in the US senate. _APSR_
+* Gilens, M. and Page, B.I., 2014. Testing theories of American politics: Elites, interest
+groups, and average citizens. _Perspectives on politics_. 
 
 #### Social identity
-
-
+* Carlos, R.F. (2021) "The Politics of the Mundane." _APSR_.
+* Jardina, A. (2021) "In-group love and out-group hate: White racial attitudes in
+contemporary US elections." _Political Behavior_.
+* Pérez, E.O. (2021) "Diversity's Child: People of Color and the Politics of Identity."
+* Oskooii, K.A., (2016) "How discrimination impacts sociopolitical behavior: A
+multidimensional perspective." _Political Psychology._
+* Nuamah, S.A. and Ogorzalek, T., 2021. "Close to Home: Place-Based Mobilization in
+Racialized Contexts." _APSR_.
 
 #### Emotions
-
-
-
-
+*Valentino, N.A., Brader, T., Groenendyk, E.W., Gregorowicz, K. and Hutchings, V.L. (2011) "Election night’s alright for fighting: The role of emotions in political
+participation." _JOP_.
+* Banks, A.J. and Valentino, N.A. (2012) "Emotional substrates of white racial
+attitudes." _AJPS_.
+* Banks, A.J., White, I.K. and McKenzie, B.D. (2019) "Black politics: How anger influences
+the political actions Blacks pursue to reduce racial inequality." _Political behavior_
+* Gadarian, S.K. and Albertson, B. (2014) "Anxiety, immigration, and the search for
+information." _Political Psychology_.
+* Chudy, J. (2021) "Racial sympathy and its political consequences." _JOP_.
 
 #### Polarization
-
-
-
-
+* Iyengar, S., Lelkes, Y., Levendusky, M., Malhotra, N. and Westwood, S.J. (2019) "The
+origins and consequences of affective polarization in the United States." _Annual Review of
+Political Science._
+* Mason, L. (2015) ""I disrespectfully agree”: The differential effects of partisan sorting on social and issue polarization." _AJPS_.
+* Egan, Patrick J. (2020) "Identity as dependent variable: How Americans shift their identities to align with their politics." _AJPS_.
+* Grumbach, J.M. (2018) "From backwaters to major policymakers: Policy polarization in
+the states, 1970–2014." _Perspectives on Politics_.
+* Grumbach, J.M. (2020) "Interest group activists and the polarization of state legislatures." _LSQ_.
 
 #### Misinformation
-
+* Jerit, J. and Zhao, Y. (2020) "Political misinformation." _Annual Review of Political
+Science_.
+* Flynn, D.J., Nyhan, B. and Reifler, J. (2017) "The nature and origins of misperceptions:
+Understanding false and unsupported beliefs about politics." _Political Psychology_.
+* Anspach, N.M. and Carlson, T.N. (2020) "What to believe? Social media commentary and
+belief in misinformation." _Political Behavior_.
+* Nyhan, B. (2020) "Facts and myths about misperceptions." _Journal of Economic
+Perspectives_.
 
 ## Political Parties
+
+### Foundations
+* Aldrich, John (1995) _Why Parties?_
+* Downs, Anthony (1957) _An Economic Theory of Democracy_ 
+
+#### Institutional Approach to Party Formation
+* Ware, Alan (1997) _Parties and Party Systems_
+* Duverger, Maurice. 1954. “The Two-Party System and the Multi-Party System.” Excerpted from Political Parties: Their Organization and Activity in the Modern State, Book II Chapter 1.
+* Cox, Gary. 1997. Making Votes Count.
+
+#### Party Systems and Organizations 
 
 
 
