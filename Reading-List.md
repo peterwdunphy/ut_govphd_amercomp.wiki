@@ -209,7 +209,62 @@ Perspectives_.
 * Duverger, Maurice. 1954. “The Two-Party System and the Multi-Party System.” Excerpted from Political Parties: Their Organization and Activity in the Modern State, Book II Chapter 1.
 * Cox, Gary. 1997. Making Votes Count.
 
-### Party Systems and Organizations 
+`we may consider adding sociological approaches here`
+
+### Party Systems * Inglehart, Ronald (1987) “From Class-Based to Values-Based Politics.” Excerpted from “Value Change in Industrial Societies.” _APSR_.
+* Key, V. O. 1955. “A Theory of Critical Elections,” _JOP_.
+* Petrocik, John R (1981) Party Coalitions.
+
+### Party Organizations
+* Bibby, John F. and Brian F. Schaffner (2007) _Politics, Parties, and Elections in America._
+* Schlesinger, Joseph A. (1985) “The New American Political Party.” _APSR_.
+
+### Party Duties and Membership
+* Bawn, Kathleen, Martin Cohen, David Carol, Seth Masket, Hans Noel, and John Zaller (2012) “A Theory of Political Parties.” _Perspectives on Politics_
+* Dominguez, C (2011) “Does the Party Matter? Endorsements in Congressional Primaries.” _PRQ_.
+
+## Party Roles
+
+### Parties in the Electorate
+
+#### Party Goals and Ideological Change
+* Ware
+* Downs
+* Cox, Gary (1990) “Centripetal and Centrifugal Incentives in Electoral Systems.” _AJPS_.
+* Strøm, Kaare (1990) “A Behavioral Theory of Competitive Parties." _AJPS_.
+* Anzia, Sarah (2021) “Party and Ideology in American Local Government: An Appraisal.” _Annual Review of Political Science_
+* Sides, John, Lynn Vavreck, Chris Warshaw (2018) “On the Representativeness of Primary Electorates.” _BJPS_.
+
+#### Parties and Election Campaigns
+* Brox, Brian and Daron Shaw. 2005. “Political Parties, American Campaigns, and Effects on Outcomes.” In Richard Katz and William Crotty (eds) _Handbook of Party Politics._
+* Barutt, Brandon and Norman Schofield. 2016. “Measuring Campaign Spending Effects in Post-Citizens United Congressional Elections.” In M. Gallego and N. Schofield (eds) _The Political Economy of Social Choices. Studies in Political Economy._
+
+#### Issue Ownership and Valence Characteristics: Strategies and Electoral Consequences
+* Petrocik, John R (1996) “Issue Ownership in Presidential Elections, with a 1980 Case Study." _AJPS_.
+* Belanger, Eric and Bonnie Meguid (2008) “Issue Salience, Issue Ownership, and Issue-Based Vote Choice.” _Electoral Studies_.
+* Stone, Walter and Elizabeth Simas. 2010. “Candidate Valence and Ideological Positions in U.S. House Elections.” _AJPS_.
+
+#### How Party Strategies Effect Public Opinion and Voting
+* Bibby and Schaffner
+* Rabinowitz and MacDonald (1989) “A Directional Theory of Issue Voting.” _APSR_.
+* Tavits, Margit (2007) “Principle vs. Pragmatism: Policy Shifts and Political Competition.” _AJPS_.
+* Slothuus, Rune and Martin Bisgaard (2020) “How Political Parties Shape Public Opinion in the Real World” _AJPS_.
+* Sides, John, Michael Tesler, and Lynn Vavreck (2017) _Identity Crisis: The 2016 Presidential Campaign and the Battle for the Meaning of America._
+
+#### Third Parties, Rise and Dominant Party Control
+* Hrano, Shigeo and James Snyder Jr (2007) “The Decline of Third-Party Voting in the United States." _JOP_.
+* Lee, Daniel. 2014. “Third-Party Threat and the Dimensionality of Major-Party Roll Call Voting.” _Public Choice_
+* McCann, James A., Ronald B. Rapoport and Walter J. Stone. 1999. “Heeding the Call: An Assessment of Mobilization into H. Ross Perot's 1992 Presidential Campaign.” _AJPS_.
+* Stone, Walter and Ronald Rapoport. 2001. “It’s Perot, Stupid! The Legacy of the 1992 Perot Movement in the Major Party System, 1994-2000.” _PS_.
+* Rosenstone, Steven J., Roy L. Behr, and Edward H. Lazarus. 1984. _Third Parties in America_
+* Lee, Daniel. 2012. “Major Party Positioning and Third Party Threat.” _PRQ_.
 
 
 # Race & Ethnic Politics
+
+
+
+
+
+
+
