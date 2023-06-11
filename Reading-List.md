@@ -271,12 +271,51 @@ Perspectives_.
 * Lowi, Theodore (2001) “The Political Parties and the Future State of the Union” In Jeffrey E. Cohen, Richard Fleisher, and Paul Kantor (eds.) _American Political Parties: Decline or Resurgence?_ 
 * Cohen, Jeffrey E. and Paul Kantor (2001) “Decline and Resurgence in the American Party System” In Jeffrey E. Cohen, Richard Fleisher, and Paul Kantor (eds.) _American Political Parties: Decline or Resurgence?_ 
 
-
 # Race & Ethnic Politics
 
+## Concept and Measurement
+
+### Defining Race and Ethnicity
+* Keita, S.O.Y., et al (2004) “Conceptualizing human variation.” _Nature Genetics_.
+* Hollinger, David (2003) “Amalgamation and Hypodescent: The Question of
+Ethnoracial Mixture in the History of the United States.” _American Historical
+Review_
+* Smedley, Audrey (1999) _Race in North America: Origin and Evolution of a World
+View._
+* Hutchings, Vincent L., and Nicholas A. Valentino (2004) “The Centrality of Race
+in American Politics.” _Annual Review of Political Science_.
+* DaCosta, Chrissie, Steven Dixon-Smith, and Gurnam Singh (2021) “Beyond
+BAME: Rethinking the politics, construction, application, and efficacy of ethnic
+categorization.”
+* Chandra, Kanchan (2006) “What Is Ethnic Identity and Does It Matter?” _Annual
+Review of Political Science._
+
+### Construction of Group Identification
+* McDaniel, Eric L. 2019. “The Prophetic and the Prosperous: Religious Ideologies
+and the Maintenance of Group Consciousness.” _PRQ_
+
+## Political Behavior
+
+### Majority Attitudes (Minorities as Objects)
+* Tesler, Michael. 2013. “The Return of Old-Fashioned Racism to White Americans’
+Partisan Preferences in the Early Obama Era. Journal of Politics 75 (01): 110-123.
+* Tesler, Michael. 2012. The Spillover of Racialization into Health Care: How
+President Obama Polarized Public Opinion by Racial Attitudes and Race.
+American Journal of Political Science 56 (3): 690-704.
+* Hopkins, Daniel. 2010. “Politicized Places: Explaining Where and When
+Immigrants Provoke Local Opposition.” American Political Science Review
+104(1):40-60.
+* Hopkins, Daniel J. 2014. “One language, two meanings: partisanship and responses
+to Spanish.” Political Communication 31(3):421-45.
+* Stephens-Dougan, LaFleur. 2016. Priming Racial Resentment without Stereotypic
+Cues. Journal of Politics 78 (3): 687-704.
+
+### Minority Attitudes (Minority as Subjects)
 
 
+## Political Institutions
 
+## Group Interactions and Intersectionality
 
 
 
