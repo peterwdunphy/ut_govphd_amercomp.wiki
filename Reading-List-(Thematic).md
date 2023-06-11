@@ -302,7 +302,7 @@ Perspectives_.
 
 ### Parties
 * Philpot, Tasha S (2007) _Race, Republicans, and the Return of the Party of Lincoln._
-* White, Ismail K., and Chryl Nicole Laird (2020) _Steadfast Democrats: How Social Forces Shape Black Political Behavior. 
+* White, Ismail K., and Chryl Nicole Laird (2020) _Steadfast Democrats: How Social Forces Shape Black Political Behavior. _
 
 ## Political Institutions
 * Guinier, Lani (1994) _The Tyranny of the Majority: Fundamental Fairness in Representative Democracy._
