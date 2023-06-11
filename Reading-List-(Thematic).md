@@ -1,4 +1,4 @@
-Below are the texts discussed divided by primary and secondary topic. Note, we do not state these are the definitive or state-of-the-art texts on a given topic but rather house this guide in the context of how American politics is instructed at UT. Also, please note that since these readings are grouped by main thematic contributions, there will be repeated texts. For an alphabetically sorted reading list that contains no repeats, please consult the `[Bibilography & Index](https://github.com/peterwdunphy/ut_govphd_amercomp/wiki/Bibliography-&-Index)` page.
+Below are the texts discussed divided by primary and secondary topic. Note, we do not state these are the definitive or state-of-the-art texts on a given topic but rather house this guide in the context of how American politics is instructed at UT. Also, please note that since these readings are grouped by main thematic contributions, there will be repeated texts. For an alphabetically sorted reading list that contains no repeats, please consult the [Bibilography & Index](https://github.com/peterwdunphy/ut_govphd_amercomp/wiki/Bibliography-&-Index) page.
 
 # Political Institutions
 
