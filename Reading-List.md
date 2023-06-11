@@ -1,14 +1,14 @@
 Below are the texts discussed divided by primary and secondary topic. Note, we do not state these are the definitive or state-of-the-art texts on a given topic but rather house this guide in the context of how American politics is instructed at UT. 
 
-## Political Institutions
+# Political Institutions
 
-### Power and Political Elites
+## Power and Political Elites
 *    Bachrach and Baratz (1962). "Two races of power." _APSR_.
 *    Moe (2005). "Power and political institutions." _Perspectives on Politics_.
 *    Dahl (1961). _Who Governs?_
 *    Schattschneider (1975). _The Semi-Sovereign People_
 
-### Parties as Institutions
+## Parties as Institutions
 * Aldrich (2011). _Why Parties? A Second Look._
 * Snyder and Ting (2002). "An informational rationale for political parties." _AJPS_.
 * Noel (2012). "The coalitional merchants: The ideological roots of the civil rights realignment." _JOP_.
@@ -18,7 +18,7 @@ Below are the texts discussed divided by primary and secondary topic. Note, we d
 * Hall and Thompson (2018). "Who punishes extremist nominees? Candidate ideology and turning out the base in U.S. elections." _APSR_.
 * Lax, Phillips, and Zelizer (2019). "The party or the purse? Unequal representation in the US Senate." _APSR_.
 
-### Interest Groups
+## Interest Groups
 * Baumgartner et al., _Lobbying and Policy Change: Who Wins, Who Loses, and Why._ 
 * Ansolabehere, de Figueiredo, and Snyder (2003). "Why is there so little money in U.S. politics?" _Journal of Economic Perspectives._
 * Hall and Deardoff (2006). Lobbying as legislative subsidy. _APSR_.
@@ -27,7 +27,7 @@ Below are the texts discussed divided by primary and secondary topic. Note, we d
 * Dwidar (2022). "Coalitional lobbying and intersectional representation in American rulemaking." _APSR_.
 
 
-### Congress
+## Congress
 * Mayhew (1974). _Congress: The Electoral Connection_
 * Fenno (1977). "U.S. House members in their constituencies: An exploration." _APSR_.
 * Canes-Wrone, Brady, and Cogan (2002). "Out of step, out of office: Electoral accountability and House members' voting." _APSR_.
@@ -39,13 +39,13 @@ Below are the texts discussed divided by primary and secondary topic. Note, we d
 * Fong (2020). "Expertise, networks, and interpersonal influence in Congress." _JOP_.
 * Ballart (2022). "Bill text and agenda control in the U.S. Congress." _JOP_.
 
-### Presidency
+## Presidency
 * Howell (2003). _Power without Persuasion: The Politics of Direct Presidential Action_.
 * Kriner and Reeves (2015). "Presidential particularism and divide-the-dollar politics." _APSR_.
 * Kinane (2021). "Control without confirmation: The politics of vacancies in presidential appointments." _APSR_.
 * Lowande and Rogowski (2021). "Executive power in crisis." _APSR_.
 
-### Executive-Legislative Relations
+## Executive-Legislative Relations
 * McCarty and Razaghian (1999). "Advice and consent: Senate responses to executive branch nominations 1885-1996." _AJPS_.
 * Groseclose and McCarty (2001). "The politics of blame: Bargaining before an audience." _AJPS_.
 * Hassell, H. J. G. and Kernell, S. (2016). "Veto rhetoric and legislative riders." _AJPS_.
@@ -53,7 +53,7 @@ Below are the texts discussed divided by primary and secondary topic. Note, we d
 * Bolton, A. and Thrower, S. (2019). "The constraining power of the purse: Executive discretion and legislative appropriations." _JOP_.
 * Bolton, A. (2022). Gridlock, bureaucratic control, and nonstatutory policymaking in Congress. _AJPS_.
 
-### Judicial Politics:
+## Judicial Politics:
 * Hansford, T. G. and Spriggs, II, J. F. (2006). _The Politics of Precedent on the U.S. Supreme Court_
 * Bailey, M. A. and Maltzman, F. (2008). "Does legal doctrine matter? Unpacking law and policy preferences on the US Supreme Court." _APSR_.
 * Welch, Combs, and Gruhl (1998). "Do black judges make a difference?" _AJPS_.
@@ -66,27 +66,27 @@ Below are the texts discussed divided by primary and secondary topic. Note, we d
 * Lane, E. A. (2022). "A separation-of-powers approach to the Supreme Court's shrinking caseload." _Journal of Law and Courts_.
 * Nelson, M. J. and Gibson, J. L. (2019). "How does hyper-politicized rhetoric affect the U.S. Supreme Court's legitimacy?" _JOP_.
 
-### Bureaucracy
+## Bureaucracy
 * Epstein, D. and O'Halloran, S. (1994). "Administrative procedures, information, and agency discretion." _AJPS_.
 * Carpenter, D., Chattopadhyay, J., Mo t, S., and Nall, C. (2012). "The complications of controlling agency time discretion: FDA review deadlines and postmarket drug safety." _AJPS_.
 * Krause, G. A. and O'Connell, A. J. (2016). "Experiential learning and presidential management of the us federal bureaucracy: Logic and evidence from agency leadership appointments." _AJPS_.
 * Lowande, K. (2018). Who polices the administrative state? _APSR_.
 * Knox, D., Lowe, W., and Mummolo, J. (2020). "Administrative records mask racially biased policing." _APSR_.
 
-### State and Local Politics
+## State and Local Politics
 * Berry, C. (2008). "Piling on: Multilevel government and the fiscal common-pool." _AJPS_.
 * Shipan, C. R. and Volden, C. (2006). "Bottom-up federalism: The diffusion of antismoking policies from US cities to states." _AJPS_.
 * Rugh, J. S. and Trounstine, J. (2011). "The provision of local public goods in diverse communities: Analyzing municipal bond elections." _JOP_.
 * Payson, J. A. (2020). "Cities in the statehouse: How local governments use lobbyists to secure state funding." _JOP_.
 * Parinandi, S. C. (2020). "Policy inventing and borrowing among state legislatures." _AJPS_.
 
-## Political Behavior
+# Political Behavior
 
-### Foundations & Measurement
+## Foundations & Measurement
 * Achen and Bartels (2016). _Democracy for realists: Why elections do not produce responsive government.
 * Berinsky, A.J. (2017) "Measuring public opinion with surveys." _Annual Review of Political Science_.
 
-#### Attitude formation, stability, and sophistication
+### Attitude formation, stability, and sophistication
 * Luskin, R.C. (1987) "Measuring political sophistication." _AJPS_.
 * Zaller (1992). _The Nature and Origins of Mass Opinion_. 
 * Zaller (2012). "What nature and origins leaves out." _Critical Review_. 
@@ -96,30 +96,30 @@ Below are the texts discussed divided by primary and secondary topic. Note, we d
 * Tesler, M. (2015). "Priming predispositions and changing policy positions: An account of when mass opinion is primed or changed." _AJPS_.
 * Oskooii, K.A., Lajevardi, N. and Collingwood, L. (2021). "Opinion shift and stability: The information environment and long-lasting opposition to Trump’s Muslim ban." _Political Behavior_.
 
-#### Vote Choice
+### Vote Choice
 * Fiorina, M.P. (1978). "Economic retrospective voting in American national elections: A micro-analysis." _AJPS_. 
 * Campbell, A., Converse, P. E., Miller, W. E., & Stokes, D. E. (1980) _The American Voter_
 * White, Ismail. and Laird, Chryl. (2020) _Steadfast Democrats_
 * Janet M. Box-Steffensmeier et al. 2004. “The Dynamics of the Partisan Gender Gap.” _APSR_.
 * Junn, J., 2017. "The Trump majority: White womanhood and the making of female voters in the US." _Politics, Groups, and Identities_.
 
-#### Voter turnout
+### Voter turnout
 * Downs (1957). _An Economic Theory of Democracy._
 * Brady, H.E., Verba, S. and Schlozman, K.L. (1995) "Beyond SES: A resource model of political participation." _APSR_.
 * Miller, A.H., Gurin, P., Gurin, G. and Malanchuk, O. (1981) "Group consciousness and political participation." _AJPS_.
 * Fraga, B.L. (2016). "Candidates or districts? Reevaluating the role of race in voter turnout." _AJPS_.
 * Barreto MA (2007) "Sí Se Puede! Latino candidates and the mobilization of Latino voters." _APSR_. 
 
-#### Other Forms of Political Participation (Beyond Voting)
+### Other Forms of Political Participation (Beyond Voting)
 * Brown, N.E. (2014) "Political participation of women of color: An intersectional analysis." _Journal of Women, Politics & Policy. _
 * Anoll, A.P. (2018) "What makes a good neighbor? Race, place, and norms of political participation." _APSR_.
 * Wasow, O. (2020) "Agenda seeding: How 1960s black protests moved elites, public opinion and voting." _APSR_.
 * Pérez, E.O., 2015. "Xenophobic rhetoric and its political effects on immigrants and their co‐ethnics." _APSR_. 
 * Roman, M., Walker, H. and Barreto, M. (2021) "How Social Ties with Undocumented Immigrants Motivate Latinx Political Participation." _PRQ_.
 
-### Role of Institutions in Political Behavior
+## Role of Institutions in Political Behavior
 
-#### The Media
+### The Media
 * Iyengar, S., Peters, M.D. and Kinder, D.R. (1982) "Experimental demonstrations of the “not-so-minimal” consequences of television news programs." _APSR_.
 * Prior, M. (2005) "News vs. entertainment: How increasing media choice widens gaps in political knowledge and turnout." _AJPS_.
 * Lajevardi, N., 2021. "The media matters: Muslim American portrayals and the effects on mass attitudes." _JOP_.
@@ -127,7 +127,7 @@ Below are the texts discussed divided by primary and secondary topic. Note, we d
 * Cacciatore, Michael A, Dietram A Scheufele and Shanto Iyengar (2016) "The end of
 framing as we know it. . . and the future of media effects." _Mass Communication and Society_.
 
-#### Mobilization
+### Mobilization
 * Rosenstone, S.J. and Hansen, J.M., (1993) _Mobilization, participation, and democracy in
 America._
 * Kalla, J.L. and Broockman, D.E. (2018) "The minimal persuasive effects of campaign contact in general elections: Evidence from 49 field experiments." _APSR_.
@@ -136,7 +136,7 @@ creating a relational context." _APSR_.
 * Valenzuela, A.A. and Michelson, M.R. 2016. "Turnout, status, and identity: Mobilizing
 Latinos to vote with group appeals." _APSR_.
 
-#### Representation and Accountability
+### Representation and Accountability
 
 * Achen and Bartels (2016). _Democracy for realists: Why elections do not produce responsive government.
 Miller, W.E. and Stokes, D.E. (1963) "Constituency influence in Congress." _APSR_. 
@@ -146,9 +146,9 @@ majority-Latino districts." _PRQ_
 • Gause, L. (2020) "Revealing issue salience via costly protest: How legislative behavior
 following protest advantages low-resource groups." _BJPS_.
 
-### Complications and Emergent Issues in Political Behavior
+## Complications and Emergent Issues in Political Behavior
 
-#### Inequality
+### Inequality
 * Achen and Bartels (2016). _Democracy for realists: Why elections do not produce responsive government.
 * Weaver, V.M. and Lerman, A.E., 2010. Political consequences of the carceral
 state. _APSR_
@@ -157,7 +157,7 @@ representation in the US senate. _APSR_
 * Gilens, M. and Page, B.I., 2014. Testing theories of American politics: Elites, interest
 groups, and average citizens. _Perspectives on politics_. 
 
-#### Social identity
+### Social identity
 * Carlos, R.F. (2021) "The Politics of the Mundane." _APSR_.
 * Jardina, A. (2021) "In-group love and out-group hate: White racial attitudes in
 contemporary US elections." _Political Behavior_.
@@ -167,7 +167,7 @@ multidimensional perspective." _Political Psychology._
 * Nuamah, S.A. and Ogorzalek, T., 2021. "Close to Home: Place-Based Mobilization in
 Racialized Contexts." _APSR_.
 
-#### Emotions
+### Emotions
 *Valentino, N.A., Brader, T., Groenendyk, E.W., Gregorowicz, K. and Hutchings, V.L. (2011) "Election night’s alright for fighting: The role of emotions in political
 participation." _JOP_.
 * Banks, A.J. and Valentino, N.A. (2012) "Emotional substrates of white racial
@@ -178,7 +178,7 @@ the political actions Blacks pursue to reduce racial inequality." _Political beh
 information." _Political Psychology_.
 * Chudy, J. (2021) "Racial sympathy and its political consequences." _JOP_.
 
-#### Polarization
+### Polarization
 * Iyengar, S., Lelkes, Y., Levendusky, M., Malhotra, N. and Westwood, S.J. (2019) "The
 origins and consequences of affective polarization in the United States." _Annual Review of
 Political Science._
@@ -188,7 +188,7 @@ Political Science._
 the states, 1970–2014." _Perspectives on Politics_.
 * Grumbach, J.M. (2020) "Interest group activists and the polarization of state legislatures." _LSQ_.
 
-#### Misinformation
+### Misinformation
 * Jerit, J. and Zhao, Y. (2020) "Political misinformation." _Annual Review of Political
 Science_.
 * Flynn, D.J., Nyhan, B. and Reifler, J. (2017) "The nature and origins of misperceptions:
@@ -198,19 +198,18 @@ belief in misinformation." _Political Behavior_.
 * Nyhan, B. (2020) "Facts and myths about misperceptions." _Journal of Economic
 Perspectives_.
 
-## Political Parties
+# Political Parties
 
-### Foundations
+## Foundations
 * Aldrich, John (1995) _Why Parties?_
 * Downs, Anthony (1957) _An Economic Theory of Democracy_ 
 
-#### Institutional Approach to Party Formation
+### Institutional Approach to Party Formation
 * Ware, Alan (1997) _Parties and Party Systems_
 * Duverger, Maurice. 1954. “The Two-Party System and the Multi-Party System.” Excerpted from Political Parties: Their Organization and Activity in the Modern State, Book II Chapter 1.
 * Cox, Gary. 1997. Making Votes Count.
 
-#### Party Systems and Organizations 
+### Party Systems and Organizations 
 
 
-
-## Race & Ethnic Politics
+# Race & Ethnic Politics
