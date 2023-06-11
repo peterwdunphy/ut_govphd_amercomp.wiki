@@ -3,7 +3,7 @@ Below are the texts discussed divided by primary and secondary topic. Note, we d
 # Political Institutions
 
 ## Power and Political Elites
-*    Bachrach and Baratz (1962). "Two races of power." _APSR_.
+*    Bachrach and Baratz (1962). "Two faces of power." _APSR_.
 *    Moe (2005). "Power and political institutions." _Perspectives on Politics_.
 *    Dahl (1961). _Who Governs?_
 *    Schattschneider (1975). _The Semi-Sovereign People_
@@ -139,12 +139,7 @@ Latinos to vote with group appeals." _APSR_.
 ### Representation and Accountability
 
 * Achen and Bartels (2016). _Democracy for realists: Why elections do not produce responsive government.
-Miller, W.E. and Stokes, D.E. (1963) "Constituency influence in Congress." _APSR_. 
-• Broockman, D.E. (2016). "Approaches to studying policy representation." _LSQ_.
-• Ocampo, A.X. (2018) "The wielding influence of political networks: representation in
-majority-Latino districts." _PRQ_
-• Gause, L. (2020) "Revealing issue salience via costly protest: How legislative behavior
-following protest advantages low-resource groups." _BJPS_.
+
 
 ## Complications and Emergent Issues in Political Behavior
 
@@ -168,8 +163,7 @@ multidimensional perspective." _Political Psychology._
 Racialized Contexts." _APSR_.
 
 ### Emotions
-*Valentino, N.A., Brader, T., Groenendyk, E.W., Gregorowicz, K. and Hutchings, V.L. (2011) "Election night’s alright for fighting: The role of emotions in political
-participation." _JOP_.
+*Valentino, N.A., Brader, T., Groenendyk, E.W., Gregorowicz, K. and Hutchings, V.L. (2011) "Election night’s alright for fighting: The role of emotions in political participation." _JOP_.
 * Banks, A.J. and Valentino, N.A. (2012) "Emotional substrates of white racial
 attitudes." _AJPS_.
 * Banks, A.J., White, I.K. and McKenzie, B.D. (2019) "Black politics: How anger influences
@@ -206,14 +200,15 @@ Perspectives_.
 
 ### Institutional Approach to Party Formation
 * Ware, Alan (1997) _Parties and Party Systems_
-* Duverger, Maurice. 1954. “The Two-Party System and the Multi-Party System.” Excerpted from Political Parties: Their Organization and Activity in the Modern State, Book II Chapter 1.
-* Cox, Gary. 1997. Making Votes Count.
+* Duverger, Maurice (1954) “The Two-Party System and the Multi-Party System.” Excerpted from _Political Parties: Their Organization and Activity in the Modern State_, Book II Chapter 1.
+* Cox, Gary (1997) _Making Votes Count._
 
 `we may consider adding sociological approaches here`
 
-### Party Systems * Inglehart, Ronald (1987) “From Class-Based to Values-Based Politics.” Excerpted from “Value Change in Industrial Societies.” _APSR_.
+### Party Systems 
+* Inglehart, Ronald (1987) “From Class-Based to Values-Based Politics.” Excerpted from “Value Change in Industrial Societies.” _APSR_.
 * Key, V. O. 1955. “A Theory of Critical Elections,” _JOP_.
-* Petrocik, John R (1981) Party Coalitions.
+* Petrocik, John R (1981) _Party Coalitions._
 
 ### Party Organizations
 * Bibby, John F. and Brian F. Schaffner (2007) _Politics, Parties, and Elections in America._
@@ -277,104 +272,67 @@ Perspectives_.
 
 ### Defining Race and Ethnicity
 * Keita, S.O.Y., et al (2004) “Conceptualizing human variation.” _Nature Genetics_.
-* Hollinger, David (2003) “Amalgamation and Hypodescent: The Question of
-Ethnoracial Mixture in the History of the United States.” _American Historical
-Review_
-* Smedley, Audrey (1999) _Race in North America: Origin and Evolution of a World
-View._
-* Hutchings, Vincent L., and Nicholas A. Valentino (2004) “The Centrality of Race
-in American Politics.” _Annual Review of Political Science_.
-* DaCosta, Chrissie, Steven Dixon-Smith, and Gurnam Singh (2021) “Beyond
-BAME: Rethinking the politics, construction, application, and efficacy of ethnic
-categorization.”
-* Chandra, Kanchan (2006) “What Is Ethnic Identity and Does It Matter?” _Annual
-Review of Political Science._
+* Hollinger, David (2003) “Amalgamation and Hypodescent: The Question of Ethnoracial Mixture in the History of the United States.” _American Historical Review_
+* Smedley, Audrey (1999) _Race in North America: Origin and Evolution of a World View._
+* Hutchings, Vincent L., and Nicholas A. Valentino (2004) “The Centrality of Race in American Politics.” _Annual Review of Political Science_.
+* DaCosta, Chrissie, Steven Dixon-Smith, and Gurnam Singh (2021) “Beyond BAME: Rethinking the politics, construction, application, and efficacy of ethnic categorization.”
+* Chandra, Kanchan (2006) “What Is Ethnic Identity and Does It Matter?” _Annual Review of Political Science._
 
 ### Construction of Group Identification
-* McDaniel, Eric (2019) “The Prophetic and the Prosperous: Religious Ideologies
-and the Maintenance of Group Consciousness.” _PRQ_
+* McDaniel, Eric (2019) “The Prophetic and the Prosperous: Religious Ideologies and the Maintenance of Group Consciousness.” _PRQ_
 
 ## Political Behavior
 
 ### Majority Attitudes (Minorities as Objects)
-* Tesler, Michael (2013) “The Return of Old-Fashioned Racism to White Americans’
-Partisan Preferences in the Early Obama Era." _JOP_.
-* Tesler, Michael (2012) "The Spillover of Racialization into Health Care: How
-President Obama Polarized Public Opinion by Racial Attitudes and Race." _AJPS_.
-* Hopkins, Daniel (2010) “Politicized Places: Explaining Where and When
-Immigrants Provoke Local Opposition.” _APSR_.
-* Hopkins, Daniel J (2014) “One language, two meanings: partisanship and responses
-to Spanish.” _Political Communication_.
-* Stephens-Dougan, LaFleur (2016) Priming Racial Resentment without Stereotypic
-Cues. _JOP_.
+* Tesler, Michael (2013) “The Return of Old-Fashioned Racism to White Americans’ Partisan Preferences in the Early Obama Era." _JOP_.
+* Tesler, Michael (2012) "The Spillover of Racialization into Health Care: How President Obama Polarized Public Opinion by Racial Attitudes and Race." _AJPS_.
+* Hopkins, Daniel (2010) “Politicized Places: Explaining Where and When Immigrants Provoke Local Opposition.” _APSR_.
+* Hopkins, Daniel J (2014) “One language, two meanings: partisanship and responses to Spanish.” _Political Communication_.
+* Stephens-Dougan, LaFleur (2016) "Priming Racial Resentment without Stereotypic Cues." _JOP_.
 
 ### Minority Attitudes (Minority as Subjects)
-* McKenzie, Brian D., and Stella M. Rouse (2013) “Shades of Faith: Religious
-Foundations of Political Attitudes among African Americans, Latinos, and
-Whites.” _AJPS_.
-* Dawson, Michael C (2001) _Black Visions: The Roots of Contemporary African-
-American Political Ideologies._
-* Harris-Lacewell, Melissa V (2003 )“The Heart of the Politics of Race: Centering
-Black People in the Study of White Racial Attitudes.” _Journal of Black Studies_.
+* McKenzie, Brian D., and Stella M. Rouse (2013) “Shades of Faith: Religious Foundations of Political Attitudes among African Americans, Latinos, and Whites.” _AJPS_.
+* Dawson, Michael C (2001) _Black Visions: The Roots of Contemporary African- American Political Ideologies._
+* Harris-Lacewell, Melissa V (2003 )“The Heart of the Politics of Race: Centering Black People in the Study of White Racial Attitudes.” _Journal of Black Studies_.
 
 ### Participation, Mobilization, and Social Movements
-* Harris, Fredrick C., Valeria Sinclair-Chapman, and Brian D. McKenzie (2005)
-“Macrodynamics of Black Political Participation in the Post-Civil Rights Era.”
-_JOP_
-* Valenzuela, Ali A., and Melissa R. Michelson (2016) “Turnout, Status, and
-Identity: Mobilizing Latinos to Vote with Group Appeals.” _APSR_.
-* McDaniel, Eric L (2008) _Politics in the Pews: The Political Mobilization of Black
-Churches._ 
+* Harris, Fredrick C., Valeria Sinclair-Chapman, and Brian D. McKenzie (2005) “Macrodynamics of Black Political Participation in the Post-Civil Rights Era.” _JOP_
+* Valenzuela, Ali A., and Melissa R. Michelson (2016) “Turnout, Status, and Identity: Mobilizing Latinos to Vote with Group Appeals.” _APSR_.
+* McDaniel, Eric L (2008) _Politics in the Pews: The Political Mobilization of Black Churches._ 
 
 ### Parties
 * Philpot, Tasha S (2007) _Race, Republicans, and the Return of the Party of Lincoln._
-* White, Ismail K., and Chryl Nicole Laird (2020) _Steadfast Democrats: How Social
-Forces Shape Black Political Behavior. 
+* White, Ismail K., and Chryl Nicole Laird (2020) _Steadfast Democrats: How Social Forces Shape Black Political Behavior. 
 
 ## Political Institutions
-* Guinier, Lani (1994) _The Tyranny of the Majority: Fundamental Fairness in
-Representative Democracy._
+* Guinier, Lani (1994) _The Tyranny of the Majority: Fundamental Fairness in Representative Democracy._
 
 ### Elections 
 * Cho, Wendy Tam (1995) “Asian - A Monolithic Voting Bloc?” _Political Behavior_.
-* Stephens-Dougan, LaFleur (2020) _Race to the Bottom : How Racial Appeals Work
-in American Politics, Chicago Studies in American Politics._
-* Kam, Cindy D., and Donald R. Kinder (2012) "Ethnocentrism as a Short-Term
-Force in the 2008 American Presidential Election."_AJPS_.
+* Stephens-Dougan, LaFleur (2020) _Race to the Bottom : How Racial Appeals Work in American Politics, Chicago Studies in American Politics._
+* Kam, Cindy D., and Donald R. Kinder (2012) "Ethnocentrism as a Short-Term Force in the 2008 American Presidential Election."_AJPS_.
 
 ### Descriptive Representation
-* Preuhs, R. R. (2005). "Descriptive Representation, Legislative Leadership, and Direct
-Democracy: Latino Influence on English Only Laws in the States, 1984-2002." _State
-Politics & Policy Quarterly_.
-* Foxworth, Raymond, Amy H. Liu, and Anand Edward Sokhey (2015) “Incorporating
-Native American History into the Curriculum: Descriptive Representation or
-Campaign Contributions?” _Social Science Quarterly_.
-* Minta, Michael D (2011) _Oversight: Representing the Interests of Blacks and Latinos
-in Congress._
+* Preuhs, R. R. (2005). "Descriptive Representation, Legislative Leadership, and Direct Democracy: Latino Influence on English Only Laws in the States, 1984-2002." _State Politics & Policy Quarterly_.
+* Foxworth, Raymond, Amy H. Liu, and Anand Edward Sokhey (2015) “Incorporating History into the Curriculum: Descriptive Representation or Campaign Contributions?” _Social Science Quarterly_.
+* Minta, Michael D (2011) _Oversight: Representing the Interests of Blacks and Latinos in Congress._
 
 ### Substantive Representation
-* Smith, Robert C (1996) _We Have No Leaders: African Americans in the Post-Civil
-Rights Era._
-* Hero, Rodney E., and Caroline J. Tolbert (1995) “Latinos and Substantive
-Representation in the U.S. House of Representatives: Direct, Indirect, or
-Nonexistent.” _AJPS_.
+* Smith, Robert C (1996) _We Have No Leaders: African Americans in the Post-Civil Rights Era._
+* Hero, Rodney E., and Caroline J. Tolbert (1995) “Latinos and Substantive Representation in the U.S. House of Representatives: Direct, Indirect, or Nonexistent.” _AJPS_.
 
 ## Group Interactions and Intersectionality
 
 ### Inter-Group Cooperation and Conflict
-* Benjamin, Andrea (2017) “Coethnic endorsements, out-group candidate preferences,
-and perceptions in local elections.” _Urban Affairs Review_.
+* Benjamin, Andrea (2017) “Coethnic endorsements, out-group candidate preferences, and perceptions in local elections.” _Urban Affairs Review_.
 * Sanchez, Gabriel R (2008) “Latino Group Consciousness and Perceptions of Commonality with African Americans.” _Social Science Quarterly_.
 
 ### Effects of Diversity
-* Howard, Christopher (2007) _The Welfare State Nobody Knows: Debunking Myths
-About U.S. Social Policy_.
+* Howard, Christopher (2007) _The Welfare State Nobody Knows: Debunking Myths About U.S. Social Policy_.
 
 ### Multidimensionality and Intersectionality
-* Metzl, Jonathan (2019) _Dying of Whiteness: How the Politics of Racial Resentment
-Is Killing America's Heartland._
-* Cohen, Cathy J (1999) _The Boundaries of Blackness: AIDS and the Breakdown of
-Black Politics._
+* Metzl, Jonathan (2019) _Dying of Whiteness: How the Politics of Racial Resentment Is Killing America's Heartland._
+* Cohen, Cathy J (1999) _The Boundaries of Blackness: AIDS and the Breakdown of Black Politics._
 
 
 
