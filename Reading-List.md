@@ -73,7 +73,7 @@ Below are the texts discussed divided by primary and secondary topic. Note, we d
 * Lowande, K. (2018). Who polices the administrative state? _APSR_.
 * Knox, D., Lowe, W., and Mummolo, J. (2020). "Administrative records mask racially biased policing." _APSR_.
 
-#### State and Local Politics
+### State and Local Politics
 * Berry, C. (2008). "Piling on: Multilevel government and the fiscal common-pool." _AJPS_.
 * Shipan, C. R. and Volden, C. (2006). "Bottom-up federalism: The diffusion of antismoking policies from US cities to states." _AJPS_.
 * Rugh, J. S. and Trounstine, J. (2011). "The provision of local public goods in diverse communities: Analyzing municipal bond elections." _JOP_.
@@ -86,7 +86,7 @@ Below are the texts discussed divided by primary and secondary topic. Note, we d
 * Achen and Bartels (2016). _Democracy for realists: Why elections do not produce responsive government.
 * Berinsky, A.J. (2017) "Measuring public opinion with surveys." _Annual Review of Political Science_.
 
-### Attitude formation, stability, and sophistication
+#### Attitude formation, stability, and sophistication
 * Luskin, R.C. (1987) "Measuring political sophistication." _AJPS_.
 * Zaller (1992). _The Nature and Origins of Mass Opinion_. 
 * Zaller (2012). "What nature and origins leaves out." _Critical Review_. 
@@ -95,6 +95,69 @@ Below are the texts discussed divided by primary and secondary topic. Note, we d
 * Campbell, A., Converse, P. E., Miller, W. E., & Stokes, D. E. (1980). _The American Voter._
 * Tesler, M. (2015). "Priming predispositions and changing policy positions: An account of when mass opinion is primed or changed." _AJPS_.
 * Oskooii, K.A., Lajevardi, N. and Collingwood, L. (2021). "Opinion shift and stability: The information environment and long-lasting opposition to Trump’s Muslim ban." _Political Behavior_.
+
+#### Vote Choice
+* Fiorina, M.P. (1978). "Economic retrospective voting in American national elections: A micro-analysis." _AJPS_. 
+* Campbell, A., Converse, P. E., Miller, W. E., & Stokes, D. E. (1980) _The American Voter_
+* White, Ismail. and Laird, Chryl. (2020) _Steadfast Democrats_
+* Janet M. Box-Steffensmeier et al. 2004. “The Dynamics of the Partisan Gender Gap.” _APSR_.
+* Junn, J., 2017. "The Trump majority: White womanhood and the making of female voters in the US." _Politics, Groups, and Identities_.
+
+#### Voter turnout
+* Downs (1957). _An Economic Theory of Democracy._
+* Brady, H.E., Verba, S. and Schlozman, K.L. (1995) "Beyond SES: A resource model of political participation." _APSR_.
+* Miller, A.H., Gurin, P., Gurin, G. and Malanchuk, O. (1981) "Group consciousness and political participation." _AJPS_.
+* Fraga, B.L. (2016). "Candidates or districts? Reevaluating the role of race in voter turnout." _AJPS_.
+* Barreto MA (2007) "Sí Se Puede! Latino candidates and the mobilization of Latino voters." _APSR_. 
+
+#### Other Forms of Political Participation (Beyond Voting)
+* Brown, N.E. (2014) "Political participation of women of color: An intersectional analysis." _Journal of Women, Politics & Policy. _
+* Anoll, A.P. (2018) "What makes a good neighbor? Race, place, and norms of political participation." _APSR_.
+* Wasow, O. (2020) "Agenda seeding: How 1960s black protests moved elites, public opinion and voting." _APSR_.
+* Pérez, E.O., 2015. "Xenophobic rhetoric and its political effects on immigrants and their co‐ethnics." _APSR_. 
+* Roman, M., Walker, H. and Barreto, M. (2021) "How Social Ties with Undocumented Immigrants Motivate Latinx Political Participation." _PRQ_.
+
+### Role of Institutions in Political Behavior
+
+#### The Media
+* Iyengar, S., Peters, M.D. and Kinder, D.R. (1982) "Experimental demonstrations of the “not-so-minimal” consequences of television news programs." _APSR_.
+* Prior, M. (2005) "News vs. entertainment: How increasing media choice widens gaps in political knowledge and turnout." _AJPS_.
+* Lajevardi, N., 2021. "The media matters: Muslim American portrayals and the effects on mass attitudes." _JOP_.
+* Kim, J.W., Guess, A., Nyhan, B. and Reifler, J. (2021) "The distorting prism of social media: How self-selection and exposure to incivility fuel online comment toxicity." _Journal of Communication_.
+* Cacciatore, Michael A, Dietram A Scheufele and Shanto Iyengar (2016) "The end of
+framing as we know it. . . and the future of media effects." _Mass Communication and Society_.
+
+#### Mobilization
+
+
+
+#### Representation and Accountability
+
+
+
+
+### Complications and Emergent Issues in Political Behavior
+
+#### Inequality
+
+
+#### Social identity
+
+
+
+#### Emotions
+
+
+
+
+
+#### Polarization
+
+
+
+
+
+#### Misinformation
 
 
 ## Political Parties
